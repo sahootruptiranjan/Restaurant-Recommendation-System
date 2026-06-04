@@ -116,3 +116,5 @@ streamlit run app.py
 - Sentiment computation on the full dataset is triggered manually (button) due to compute time
 - All charts use a consistent dark theme via `LAYOUT_DEFAULTS` in `charts.py`
 - The app is fully modular — each page is an independent `render(df)` function
+=======
+# Restaurant-Recommendation-System
